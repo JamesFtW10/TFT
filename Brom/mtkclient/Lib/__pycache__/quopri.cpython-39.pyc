@@ -1,0 +1,32 @@
+CommonDesignTimeProperties.SetLayoutOverrides
+12/26/2022 16:54:13.432 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetIsGroup
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetIsGroup
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetLayoutRect
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetLayoutRect
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetSlotOrigin
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetSlotOrigin
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetCopyToken
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetCopyToken
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetTestName
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetTestName
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetIsAnimated
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetIsAnimated
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetShouldSerialize
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetShouldSerialize
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.GetLayoutRounding
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlCommonDesignTimeProperties.SetLayoutRounding
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlDependencyPropertyImplementation.GetDefaultValue
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.IsDefaultValue
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.GetValue
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.SetValue
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.IsSet
+12/26/2022 16:54:13.448 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.GetValueSource
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.GetValueSourceInternal
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.ClearValue
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyProperty'. while compiling method WindowsUIXamlDependencyPropertyImplementation.get_DependencyProperty
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.SetBinding
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDependencyPropertyImplementation.IsAnimationProhibited
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.Data.Json.JsonValue'. while compiling method WindowsUIXamlDesignDataProvider.CreateDesignDataFromJson
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.Foundation.Collections.IObservableVector`1'. while compiling method WindowsUIXamlDesignDataProvider.IsJsonWrappedType
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime type 'Windows.UI.Xaml.DependencyObject'. while compiling method WindowsUIXamlDesignTimeProperties.GetDependencyObjectPropertyValue
+12/26/2022 16:54:13.464 [4200]: 1>Could not find Windows Runtime ty

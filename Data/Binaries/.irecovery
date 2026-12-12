@@ -1,0 +1,32 @@
+reset
+ibss
+rset
+reseet
+reset
+go
+go
+ramdisk
+go
+reset
+ramdisk
+ramdisk
+ramdisk
+exit
+kill
+exit
+exit recovery
+exit recovery mode
+setenv auto-boot true
+saveenv
+reebot
+reboot
+setenv boot-args usbserial=enabled
+saveenv
+reboot
+setenv boot-args usbserial=enabled
+saveenv
+reebot
+reboot
+irecovery.exe -m
+irecovery.exe -m
+EXIT

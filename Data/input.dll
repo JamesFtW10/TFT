@@ -1,0 +1,17 @@
+
+7-Zip 17.01 ZS v1.3.2 R1 (x64) : Copyright (c) 1999-2017 Igor Pavlov : 2017-10-31
+
+Scanning the drive for archives:
+1 file, 1725019 bytes (1685 KiB)
+
+Extracting archive: Adb.zip
+--
+Path = Adb.zip
+Type = zip
+Physical Size = 1725019
+
+Everything is Ok
+
+Files: 28
+Size:       611563192
+Compressed: 1725019

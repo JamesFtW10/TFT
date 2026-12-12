@@ -1,0 +1,102 @@
+[ByPass Software configuration]
+ByPass C2K connection = no
+
+
+[Connected Configuration]
+BackUp Before Disconnect = yes
+Baudrate = 921600
+BypassAP mode = 0
+COM PORT = USB COM
+Enable Comport Monitor = yes
+Flow control = Software
+Meta trace mode = None
+ShutDown When Disconnect = yes
+Target Type = Smart phone
+dump file path = 
+
+
+[Debug Info]
+TurnOnDebugLog = false
+
+
+[META waiting time]
+Boot Timeout = infinite
+
+
+[MTK Internal NVRAMEDITOR LID Category]
+MTK User defined LID category1 = UMTS
+MTK User defined LID category2 = LTE
+MTK User defined LID category3 = C2K
+MTK User defined LID category4 = 
+MTK User defined LID category5 = 
+
+
+[Main menu]
+Authentication file = 
+Auto control power supply = no
+Baseband chip = auto detect
+Boot meta mode retry number = 3
+Certificate file = 
+Clock rate = 
+Disable HW flow control = yes
+GSM850 support = 
+META log path = C:\
+Menu selection = Get version
+TST message format = 
+
+
+[Power supply table]
+CURRENT_LIMIT = 2000
+NORMAL_VOLTAGE = 3800
+OFF_VOLTAGE = 0
+
+
+[SP Connect time]
+AP connect timeout = 120000
+Access composite preloader USB delay time = 500
+Access kernel USB delay time = 500
+Comport Generate Timeout = 120000
+Veirfy Encrypted Password Timeout = 120000
+
+
+[Smart Phone Option Table]
+Bypass boot = no
+Detect Booting Completed = no
+Enable composite kernel port = no
+Only preloader port = no
+Send AT command to connect modem meta mode = no
+Switch to external modem port = no
+
+
+[Special Target Option Table]
+Active Modem = 0
+Modem Channel Type = 0
+Modem Only Channel Type = 1
+Modem Only Connect Type = 1
+Modem Only Service Type = 2
+Modem Only Switch Mode = 0
+Modem Service Type = 0
+Number of Modem = 0
+
+
+; move to User_Latest_Settings.txt
+; [Customer NVRAMEDITOR LID Category]
+; Customer defined LID category1 = 
+
+; move to User_Latest_Settings.txt
+; [NVRAMEDITOR LID Customize List Category 1]
+; Category Name = 
+; LID1 = 
+[Troubleshooting SOP Link]
+META connection SOP = 
+
+
+[USB Filter]
+BootROM com port filter = VID_0E8D&PID_0003
+Com port filter = 
+Composite preloader = yes
+Debug com port filter = VID_0E8D&PID_2040&MI_04 VID_0E8D&PID_200A&MI_04
+Kernel com port filter = VID_0E8D&PID_202D&MI_01 VID_0E8D&PID_2040&MI_02 VID_0E8D&PID_2007 VID_0E8D&PID_2006&MI_02 VID_0BB4&PID_0005&MI_02 VID_1004&PID_6000 VID_0E8D&PID_7101&MI_00 VID_0E8D&PID_200E VID_0E8D&PID_200A&MI_02 VID_12D1&Subclass_12
+META com port filter = VID_0E8D&PID_7104&REV_0001&MI_03 VID_0E8D&PID_7104&MI_03 VID_0E8D&PID_7125&REV_0001&MI_05 VID_0E8D&PID_7125&MI_05 VID_0E8D&PID_7126&REV_0001&MI_05 VID_0E8D&PID_7126&MI_05 VID_0E8D&PID_7127&REV_0001&MI_07 VID_0E8D&PID_7127&MI_07 VID_8087&PID_0B64
+Preloader composite port filter = VID_1004&PID_6000
+Preloader single port filter = VID_0E8D&PID_2000 VID_0525&PID_A4A7

@@ -1,0 +1,1515 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+TFTUnlock
+</name>
+</assembly>
+<members>
+<member name="T:TFTUnlock.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._135_degrees_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._135_degrees_24pxe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._1password_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._1password_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._2_15px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources._7zip_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.access_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.access_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.add_folder_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.add_folder_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.admin_settings_male_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.admin_settings_male_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.alarm_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.ANDROID">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.apple122">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.auth">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.automatic_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.automatic_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.automation_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.available_updates_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.AZUZ">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.backlight">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.bell_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.beta">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.brom">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.broom_24pxt">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.broom_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.broom_26px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.bug_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.call_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.call_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.charging">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.check_all_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.check_circle_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.chrome_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.chrome_24pxw">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.close_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.close_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.close_24px11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.connected_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.connectedd_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.construction_15px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.construction_15px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.copy_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.copy_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.copy_link_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.copy_link_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.create_archive_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.create_archive_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.cyber_security_24px2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.cyber_security_24px3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.data_backup_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.data_backup_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.data_encryption_18px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.data_provider_24pxe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.database_administrator_18px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.database_restore_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.database_restore_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.defaultApk">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.delete_folder_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.delete_folder_24pxD">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.delete_widget_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.delete_widget_24pxD">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.desktop_download_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.desktop_download_24pxW">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.disconnected_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.disconnected_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.done_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.done_24px11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.done_24px2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.download_from_ftp_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.download_from_ftp_24pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.downloading_updates_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.downloading_updates_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.downloads_folder_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.dvi_15px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.edl">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.electronics_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.end_call_male_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.end_call_male_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.enter_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.erase_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.erase_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.erase_image_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.erase_image_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.eraser_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.eraser_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.error_96pxe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.es_file_explorer_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.es_file_explorer_24pxD">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.extensions_folder_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.extensions_folder_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.factory">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.fantasy_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.fantasy_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.fantasy_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.fantasy_26pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.file_settings_12px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.flash_on_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.folder_settings_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.folder_settings_24pxZ">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_screen_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_screen_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_screen_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_screen_24pxS1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_stop_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_stop_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_stop_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.full_stop_24pxS1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.good_pincode_24pxu">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.help_52px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.hide_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.hide_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.huaw212">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.ignition_switch_warning_24pxt">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.ignition_switch_warning_24pxt1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Image_not_available">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.INFINEX">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.info_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.insect_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.installing_updates_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.installing_updates_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.integrated_circuit_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.integrated_circuit_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.itel">
+<summary>
+  Looks up a localized string similar to Select Model...
+iTel A12
+iTel A13
+iTel A14
+iTel A14
+iTel A14
+iTel A14S
+iTel A16
+iTel A20
+iTel A21
+iTel A23
+iTel A24
+iTel A24 v2
+iTel A25
+iTel A25 Pro
+iTel A26
+iTel A33
+iTel A36
+iTel A37
+iTel A40
+iTel A41
+iTel A41 Plus
+iTel A42 Plus
+iTel A44 Air
+iTel A44 Power
+iTel A48
+iTel A49
+iTel A51
+iTel A55
+iTel A55 LTE
+iTel A56
+iTel A56 LTE
+iTel A56 Pro
+iTel A57
+iTel A58 Pro
+iTel P11
+iTel P12
+iTel P15
+iTel P17 
+iTel P33
+iTel P33 Plus
+iTel P36
+iTel P37
+iTel P38 Pro
+iTel P41
+i [rest of string was truncated]&quot;;.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.job_24pxE">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.key_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.key_20pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.key_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.key_24pxs">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.landlord_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.laptop_settings_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.laptop_settings_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.leaf_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.leaf_24px2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Lenovo">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.LG">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.LG1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.life_cycle_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.life_cycle_24px2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.lifebuoy_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.lock_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.lock_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.lock_24pxw">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.locker_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.locker_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.login_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.mac_client_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.mac_client_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.male_user_18px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.male_user_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.mark_view_as_non_hidden_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.mark_view_as_non_hidden_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.me121">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Mediatek">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.micro_sd_12px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.micro_sd_15px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.micro_sd_15px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.micro_sd_15px11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.microchip_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.microchip_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.microsoft_edge_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.microsoft_edge_24pxe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.monitor_20px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.no_phones_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.no_phones_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.NOKIA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.ok_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.opened_folder_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.OPPO">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.padlock_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.padlock_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.padlock_24pxQ">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.padlock_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.padlock_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.password_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.password_key_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.payload">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.phonelink_setup_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.phonelink_setup_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.pin_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.pin_48px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.privacy_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.privacy_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.profile_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.profile_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.project_setup_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.project_setup_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.protect_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.public_cloud_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.public_cloud_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.punch_hole_removal_24pxc">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.qr_code_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Qualcomm">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.quick_mode_on_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.quick_mode_onwew_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.read_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.read_online_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.read_online_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.readimei">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.reboot">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.reboot_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.reboot_24pxs">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.recycled_water_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.recycled_water_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.replace_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.replace_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.reset_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.rest_api_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.rest_api_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.rs_232_female_15px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.rs_232_female_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.s_26px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.samovar_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.SAMSUNG">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.SAMSUNG1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.SAMSUNG221">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.SAMSUSANG221">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.scan_wi_fi_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.scan_wi_fi_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Screenshot_1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.screenshot_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.scroll_up_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.scroll_up_24px11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.secured_file_24pxc">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.secured_file_24pxe">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.secured_network_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.secured_network_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.security_energy_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.security_energy_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.security_wi_fi_24px12">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.security_wi_fi_24px44">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.settings_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.settings_24pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.settings_24pxW">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.show_password_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.show_password_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.shutdown_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.shutdown_24pxw">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.snabdragon12">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.software_installer_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.software_installer_24pxW">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.soundfry_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.soundfry_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.spdr21">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Spreadtrum">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.study_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.study_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.sync_settings_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.sync_settings_24pxD">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.sync_settings_24pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TECNO">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TECNO1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TFT">
+<summary>
+  Looks up a localized string similar to {\rtf1\fbidis\ansi\ansicpg1252\deff0{\fonttbl{\f0\fnil\fcharset0 Segoe UI;}}
+{\colortbl ;\red251\green103\blue66;\red255\green192\blue0;\red75\green172\blue198;\red79\green129\blue189;\red204\green204\blue204;\red255\green255\blue255;\red221\green132\blue132;\red155\green187\blue89;\red13\green242\blue208;\red0\green0\blue255;}
+{\*\generator Msftedit 5.41.21.2510;}\viewkind4\uc1\pard\ltrpar\sl240\slmult1\cf1\lang1033\b\f0\fs20 TFT Unlock Tools-2024-4.4.2.1 Auto update\par
+\par
+\pard\ltrpar\cf2\ul Huawei [rest of string was truncated]&quot;;.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TFT_ICO2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TFT_LOGO">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.tftload">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TFTUnlock">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.TFTUPDATE">
+<summary>
+  Looks up a localized resource of type System.Byte[].
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.themis_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.themis_24pxw">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.time_20px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Uddntitled_2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.unavailable_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.unavailable_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Universal">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.Untitled_1s">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.upload_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.upload_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.upward_arrow_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.usb_connector_15pxq">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.usb_connector_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.usb_connector_24pxA">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.VIVO">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.VIVO1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.VIVO123">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.VSMART">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.warning_shield_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.warning_shield_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.whatsapp_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wi_fi_lock_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.windows_client_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.without_internet_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wok_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wok_24px1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wolfram_alpha_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wrench_24px">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:TFTUnlock.My.Resources.Resources.wrench_24pxS">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>

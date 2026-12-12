@@ -1,0 +1,17 @@
+4.0.dll] The type specified by the IBC data is no longer present in the assembly's metadata.  The type was [mscorlib]System.Lazy`1+<>c__DisplayClass0.
+12/26/2022 16:54:35.600 [4200]: 1>Failed to load method token 69000bfd for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.Utilities.v14.0.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:35.616 [4200]: 1>Failed to load method token 690011ee for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.Utilities.v14.0.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:35.631 [4200]: 1>Failed to load method token 690006ac for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.Utilities.v14.0.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:35.631 [4200]: 1>Failed to load type token 690006b0 for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.Utilities.v14.0.dll] The type specified by the IBC data is no longer present in the assembly's metadata.  The type was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary+<>c__DisplayClass1`3.
+12/26/2022 16:54:35.865 [4200]: 1>Microsoft.VisualStudio.ProjectSystem.Utilities.v14.0, Version=14.1.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a
+12/26/2022 16:54:35.959 [4200]: 1>	Source MVID:	{45FD3709-B0DF-47C2-B498-1C522728B2BD}
+	NGen GUID sign:	{D505089A-CD4F-D2F8-D8F4-E71F2E305D5E}
+	OS:		WinNT
+	Processor:	x86(Pentium 4) (features: 00008001)
+	Runtime:	4.0.30319.0
+	clr.dll:	TimeStamp=5DE6DA2A, VirtualSize=007B0000
+	Flags:		
+	Scenarios:		<no debug info> <no debugger>

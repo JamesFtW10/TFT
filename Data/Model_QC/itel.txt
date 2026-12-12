@@ -1,0 +1,60 @@
+Select Model...
+iTel A12
+iTel A13
+iTel A14
+iTel A14
+iTel A14
+iTel A14S
+iTel A16
+iTel A20
+iTel A21
+iTel A23
+iTel A24
+iTel A24 v2
+iTel A25
+iTel A25 Pro
+iTel A26
+iTel A33
+iTel A36
+iTel A37
+iTel A40
+iTel A41
+iTel A41 Plus
+iTel A42 Plus
+iTel A44 Air
+iTel A44 Power
+iTel A48
+iTel A49
+iTel A51
+iTel A55
+iTel A55 LTE
+iTel A56
+iTel A56 LTE
+iTel A56 Pro
+iTel A57
+iTel A58 Pro
+iTel P11
+iTel P12
+iTel P15
+iTel P17 
+iTel P33
+iTel P33 Plus
+iTel P36
+iTel P37
+iTel P38 Pro
+iTel P41
+iTel S15
+iTel S15 Pro
+iTel S16 Pro (Vision 2)
+iTel S17
+iTel AC13
+iTel AC60
+iTel SA633
+iTel S662LC
+ITel Alpha Lite
+iTel V41
+iTel Vision 1
+iTel Vision 1 Pro
+iTel Vision 1 Pro v2
+iTel Vision 2 Plus
+iTel Vision 3 Plus

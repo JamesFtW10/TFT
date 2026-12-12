@@ -1,0 +1,195 @@
+Start Log for today
+14/10/2022 11:31:56 ص -- can't detect or reboot and try again
+14/10/2022 11:31:56 ص -- 
+Firehouse Patch
+14/10/2022 11:31:56 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:33:07 ص -- can't detect or reboot and try again
+14/10/2022 11:33:07 ص -- 
+Firehouse Patch
+14/10/2022 11:33:07 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:35:24 ص -- can't detect or reboot and try again
+14/10/2022 11:35:24 ص -- 
+Firehouse Patch
+14/10/2022 11:35:24 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:36:56 ص -- can't detect or reboot and try again
+14/10/2022 11:36:56 ص -- 
+Firehouse Patch
+14/10/2022 11:36:56 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:37:14 ص -- can't detect or reboot and try again
+14/10/2022 11:37:14 ص -- 
+Firehouse Patch
+14/10/2022 11:37:14 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:37:17 ص -- can't detect or reboot and try again
+14/10/2022 11:37:17 ص -- 
+Firehouse Patch
+14/10/2022 11:37:17 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:38:33 ص -- can't detect or reboot and try again
+14/10/2022 11:38:33 ص -- 
+Firehouse Patch
+14/10/2022 11:38:33 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:38:57 ص -- can't detect or reboot and try again
+14/10/2022 11:38:57 ص -- 
+Firehouse Patch
+14/10/2022 11:38:57 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:39:00 ص -- can't detect or reboot and try again
+14/10/2022 11:39:00 ص -- 
+Firehouse Patch
+14/10/2022 11:39:00 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:48:45 ص -- 
+Firehouse Patch
+14/10/2022 11:48:45 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:51:51 ص -- 
+Firehouse Patch
+14/10/2022 11:51:51 ص -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 11:58:02 ص -- 
+Read CPU...
+14/10/2022 11:59:33 ص -- 
+Read CPU...
+14/10/2022 11:59:33 ص -- can't detect or reboot and try again
+14/10/2022 12:03:04 م -- 
+Read CPU...
+14/10/2022 12:04:28 م -- 
+Read CPU...
+14/10/2022 12:06:00 م -- 
+Read CPU...
+14/10/2022 12:06:50 م -- 
+Read CPU...
+14/10/2022 12:09:24 م -- 
+Read CPU...
+14/10/2022 12:09:24 م -- can't detect or reboot and try again
+14/10/2022 12:09:48 م -- 
+Read CPU...
+14/10/2022 12:09:48 م -- can't detect or reboot and try again
+14/10/2022 12:10:28 م -- 
+Read CPU...
+14/10/2022 12:10:28 م -- can't detect or reboot and try again
+14/10/2022 12:10:30 م -- 
+Read CPU...
+14/10/2022 12:10:30 م -- can't detect or reboot and try again
+14/10/2022 12:12:43 م -- 
+Read CPU...
+14/10/2022 12:14:03 م -- 
+Read CPU...
+14/10/2022 12:14:03 م -- can't detect or reboot and try again
+14/10/2022 12:15:14 م -- 
+Read CPU...
+14/10/2022 12:15:20 م -- 
+Read CPU...
+14/10/2022 01:16:15 م -- 
+Read CPU...
+14/10/2022 01:16:17 م -- can't detect or reboot and try again
+14/10/2022 01:19:03 م -- 
+Firehouse Patch
+14/10/2022 01:20:33 م -- 
+Read CPU...
+14/10/2022 01:20:33 م -- can't detect or reboot and try again
+14/10/2022 01:20:44 م -- 
+Read CPU...
+14/10/2022 01:20:44 م -- can't detect or reboot and try again
+14/10/2022 01:21:05 م -- 
+Read CPU...
+14/10/2022 01:21:05 م -- can't detect or reboot and try again
+14/10/2022 01:21:20 م -- 
+Read CPU...
+14/10/2022 01:21:20 م -- can't detect or reboot and try again
+14/10/2022 01:26:39 م -- 
+Read CPU...
+14/10/2022 01:27:48 م -- 
+Read CPU...
+14/10/2022 01:28:04 م -- 
+Read CPU...
+14/10/2022 01:28:04 م -- can't detect or reboot and try again
+14/10/2022 01:28:22 م -- 
+Read CPU...
+14/10/2022 01:28:22 م -- can't detect or reboot and try again
+14/10/2022 01:29:09 م -- 
+Read CPU...
+14/10/2022 01:31:10 م -- 
+Read CPU...
+14/10/2022 01:31:11 م -- can't detect or reboot and try again
+14/10/2022 01:31:15 م -- 
+Read CPU...
+14/10/2022 01:31:15 م -- can't detect or reboot and try again
+14/10/2022 01:33:16 م -- 
+Firehouse Patch
+14/10/2022 01:33:16 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:38:14 م -- 
+Read CPU...
+14/10/2022 01:38:20 م -- 
+Read CPU...
+14/10/2022 01:38:46 م -- 
+Read CPU...
+14/10/2022 01:38:46 م -- can't detect or reboot and try again
+14/10/2022 01:39:06 م -- 
+Read CPU...
+14/10/2022 01:39:07 م -- 
+Read CPU...
+14/10/2022 01:39:07 م -- can't detect or reboot and try again
+14/10/2022 01:39:07 م -- can't detect or reboot and try again
+14/10/2022 01:39:11 م -- 
+Read CPU...
+14/10/2022 01:39:11 م -- can't detect or reboot and try again
+14/10/2022 01:40:57 م -- 
+Firehouse Patch
+14/10/2022 01:40:57 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:41:43 م -- 
+Firehouse Patch
+14/10/2022 01:43:26 م -- 
+Firehouse Patch
+14/10/2022 01:43:26 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:43:46 م -- 
+Firehouse Patch
+14/10/2022 01:43:47 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:43:49 م -- 
+Firehouse Patch
+14/10/2022 01:43:49 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:44:15 م -- 
+Firehouse Patch
+14/10/2022 01:44:15 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:44:30 م -- 
+Firehouse Patch
+14/10/2022 01:44:30 م -- 
+Identify Failed : Coba pilih Firehose Lain
+14/10/2022 01:45:26 م -- 
+Read CPU...
+14/10/2022 01:45:27 م -- can't detect or reboot and try again
+14/10/2022 01:45:52 م -- 
+Read CPU...
+14/10/2022 01:45:52 م -- can't detect or reboot and try again
+14/10/2022 01:48:47 م -- 
+Read CPU...
+14/10/2022 01:50:00 م -- 
+Read CPU...
+14/10/2022 01:50:00 م -- can't detect or reboot and try again
+14/10/2022 01:50:05 م -- 
+Read CPU...
+14/10/2022 01:50:05 م -- can't detect or reboot and try again
+14/10/2022 01:50:27 م -- 
+Read CPU...
+14/10/2022 01:50:27 م -- can't detect or reboot and try again
+14/10/2022 01:54:03 م -- 
+Read CPU...
+14/10/2022 01:54:03 م -- can't detect or reboot and try again
+14/10/2022 01:55:08 م -- 
+Read CPU...
+14/10/2022 01:55:13 م -- 
+Read CPU...
+14/10/2022 02:02:45 م -- 
+Read CPU...

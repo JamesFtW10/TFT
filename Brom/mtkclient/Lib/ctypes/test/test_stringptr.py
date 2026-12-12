@@ -1,0 +1,13 @@
+/26/2022 16:54:36.942 [4200]: 1>Failed to load method token 69000826 for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableHashSet`1.<.cctor>b__0().
+
+12/26/2022 16:54:36.957 [4200]: 1>Failed to load method token 69000bc9 for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:36.957 [4200]: 1>Failed to load method token 69000bd2 for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:36.957 [4200]: 1>Failed to load method token 69000c69 for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableHashSet`1.<.cctor>b__0().
+
+12/26/2022 16:54:36.957 [4200]: 1>Failed to load method token 69000edb for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableHashSet`1.<.cctor>b__0().
+
+12/26/2022 16:54:36.973 [4200]: 1>Failed to load method token 6900122c for the profile data in [C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ProjectSystem.V14Only.dll] The method specified by the IBC data is no longer present in the assembly's metadata.  The method was [System.Collections.Immutable]System.Collections.Immutable.ImmutableDictionary`2.<.cctor>b__12().
+
+12/26/2022 16:54:36.973 [4200]: 1>Failed to load method token 69001302 for the profile data in [C:\Prog

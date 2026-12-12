@@ -1,0 +1,64 @@
+Xiaomi Mi NOTE 3
+Xiaomi Mi MAX
+Xiaomi Mi MAX 2
+Xiaomi Mi A1
+Xiaomi Mi A2 LITE (daisy)
+Xiaomi Mi A3
+Xiaomi Mi 5
+Xiaomi Mi 6
+Xiaomi Mi 8
+Xiaomi Mi 8 LITE (youth)
+Xiaomi Mi 9
+Xiaomi MI 11 PRO (mars)
+Xiaomi MI 11 ULTRA (star)
+Xiaomi MI 11 LITE 4G (courbet)
+Xiaomi MI 11 LITE 5G
+Xiaomi MI 11 LITE 5G NE
+Xiaomi Mi 5C
+Xiaomi MI 5X
+Xiaomi 11T Pro (vili)
+Redmi Y3 (onc)
+Redmi 5 (rosy)
+Redmi 6 PRO (sakura)
+Redmi 5 PLUS
+Redmi 5 (rosy)
+Redmi 7 (onclite)
+Redmi GO (tiare)
+Redmi 9T
+Redmi 9T NFC
+Redmi 9 POWER
+Redmi 10C
+Redmi 10 India
+Redmi 10 Power
+Redmi NOTE 7, Redmi NOTE 7S (lavender)
+Redmi NOTE 7 (violet)
+Redmi NOTE 7 PRO
+Redmi NOTE 8, Redmi NOTE 8T
+Redmi NOTE 8 M1908C3JH, M1908C3JG, M1908C3JI
+Redmi 8 (olive)
+Redmi 8A (olivelite)
+Redmi 9T, Redmi 9T NFC, Redmi 9 POWER
+Redmi NOTE 4
+Redmi Note-5
+Redmi NOTE 5
+Redmi NOTE 5A
+Redmi NOTE 4X, Redmi NOTE 4
+Redmi NOTE 6 PRO (tulip)
+Redmi NOTE 9 PRO
+Redmi NOTE 9S
+Redmi NOTE 10 (mojito)
+Redmi NOTE 10
+Redmi NOTE 10 PRO, Redmi NOTE 10 PRO MAX
+Redmi NOTE 11 Pro 5G
+Redmi K20, MI 9T (davinci)
+Redmi K20 PRO, MI 9T PRO (raphael)
+Redmi K30 4G (phoenix)
+Redmi K30 5G (picasso)
+Redmi K40, POCO F3, MI 11X (alioth)
+Redmi K40 PRO, MI 11i, MI 11X PRO (haydn)
+Redmi S2
+Redmi Y2 (ysl)
+POCO F1
+POCO X3 Pro (vayu)
+POCO X3, POCO X3 NFC (surya)
+POCO X4 Pro 5G

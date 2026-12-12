@@ -1,0 +1,59 @@
+Huawei lld-al10
+Huawei BKL-AL20
+Huawei col-l29
+Huawei 7 PLUS
+Huawei Y5 2019 AMN-LX2
+Huawei Y6 Prime MRD-LX1F
+Huawei Y6S
+Huawei Y6p MED-LX9
+Huawei Y7 2018
+Huawei Y7 Prime 2019 DUB-LX1
+Huawei Y9A FRL-23
+Huawei Y9 Prime STK L21, STK L22
+Huawei Y9 2019 JKM-LX1
+Huawei Y9S STK-L21
+Huawei P8 Lite
+Huawei P9 Lite
+Huawei Enjoy 20 Pro 5G DVC-AN20 DVC-AN00
+Huawei D-01J, BTV-DL09, BTV-W09, BTV-L0J
+Huawei GR5 2017 BLL-L22
+Huawei ASCEND G6
+Huawei G8 RIO-AL0
+Huawei P20 Lite ANE-LX1, ANE-LX2
+Huawei P30 Lite MAR-L22B, MAR-LX3A
+Huawei p40 Lite JNY-LX1
+Huawei P SMART FIG-LX1
+Huawei Meta 7
+Huawei Meta 8
+Huawei Meta 9
+Huawei Meta 9 Pro
+Huawei Meta 10 Lite
+Huawei Meta 20 Lite
+Huawei Mediapad T3
+Huawei Mediapad M5 Lite BAH2-W09
+Huawei Mediapad Table M5 CMR-W09
+Huawei Nova2 Lite LDN-LX2
+Huawei Nova 3i INE-LX1, INE-LX2
+Huawei NOVA3 PAR-AL00
+Huawei Nova 3E
+Huawei FIG-AL10 FIG-LX1 FIG-LX2
+Honor PIAY
+Honor 7A
+Honor 8C
+Honor 3C H30-U10
+Honor 6X
+Honor 8C
+Honor 8X JSN-L22
+Honor 8X MAX ARE-AL00, ARE-L22
+Honor X7 Cma-lx2
+Honor X8 TFY-LX1
+Honor X9 ANY-LX3
+Honor 6
+Honor 7
+Honor 9 Lite
+Honor 9I
+Honor 10
+Honor 50
+Honor 50 Lite
+Honor X10 5G TEL-AN10 - TEL-AN00
+Honor View 30 OXF-AN00 OXF-AN00

@@ -1,0 +1,844 @@
+﻿05/13/24 13:48:33.486 [6684][7044]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 13:48:33.486 [6684][7044]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/13/24 14:19:55.981 [5048][4620]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 14:19:55.981 [5048][4620]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 14:24:13.834 [9172][6804]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 14:24:13.834 [9172][6804]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 14:53:07.822 [8336][5740]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 14:53:07.822 [8336][5740]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 14:55:32.298 [7288][7204]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 14:55:32.298 [7288][7204]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 14:56:24.581 [8536][8696]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 14:56:24.581 [8536][8696]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:03:27.785 [6548][8120]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:03:27.785 [6548][8120]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:06:04.757 [6120][6376]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:06:04.757 [6120][6376]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:07:46.613 [5620][7384]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:07:46.613 [5620][7384]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:14:08.503 [4648][5596]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:14:08.503 [4648][5596]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:16:45.441 [4372][4964]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:16:45.441 [4372][4964]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:25:22.813 [2492][8620]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:25:22.813 [2492][8620]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:27:24.769 [9060][3760]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:27:24.769 [9060][3760]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+05/13/24 15:30:25.818 [8444][5500]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:30:25.818 [8444][5500]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+05/13/24 15:33:00.282 [7728][8964]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:33:00.282 [7728][8964]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:36:08.482 [7284][6168]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:36:08.482 [7284][6168]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:41:02.558 [8696][1148]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:41:02.558 [8696][1148]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:45:16.071 [7328][7060]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:45:16.071 [7328][7060]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 15:56:04.598 [7272][8424]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 15:56:04.598 [7272][8424]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 16:02:55.584 [8968][7392]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 16:02:55.584 [8968][7392]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/13/24 16:45:37.740 [2352][1408]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 16:45:37.740 [2352][1408]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Error: Connect target failed
+
+05/13/24 16:47:09.943 [5332][6056]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 16:47:09.943 [5332][6056]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 17:05:24.227 [1764][6140]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 17:05:24.227 [1764][6140]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 17:11:19.025 [4668][6488]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 17:11:19.025 [4668][6488]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 17:45:54.580 [7388][7392]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 17:45:54.581 [7388][7392]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 17:48:38.464 [8068][8004]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 17:48:38.464 [8068][8004]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 17:54:35.730 [6464][6356]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 17:54:35.730 [6464][6356]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 18:50:29.463 [8080][7792]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 18:50:29.463 [8080][7792]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 18:53:47.993 [6976][7276]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 18:53:47.993 [6976][7276]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 18:54:41.124 [5388][5708]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 18:54:41.124 [5388][5708]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 18:57:55.348 [5388][7368]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 18:57:55.348 [5388][7368]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 18:59:40.033 [7064][4380]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 18:59:40.033 [7064][4380]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/13/24 20:02:55.530 [3712][4236]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 20:02:55.530 [3712][4236]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/13/24 20:13:29.864 [7532][7328]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 20:13:29.864 [7532][7328]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/13/24 20:57:49.640 [7336][7440]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 20:57:49.640 [7336][7440]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/13/24 20:58:10.419 [8004][7428]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/13/24 20:58:10.419 [8004][7428]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:47:31.311 [2232][6112]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:47:31.311 [2232][6112]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:49:22.511 [6732][5300]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:49:22.511 [6732][5300]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:49:36.067 [6928][6200]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:49:36.067 [6928][6200]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:50:09.593 [1904][6368]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:50:09.593 [1904][6368]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:51:16.862 [5432][5464]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:51:16.862 [5432][5464]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:54:30.623 [5612][3976]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:54:30.623 [5612][3976]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:56:52.772 [5736][5636]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:56:52.772 [5736][5636]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:56:56.844 [5828][2124]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:56:56.844 [5828][2124]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:57:04.707 [6824][6864]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:57:04.707 [6824][6864]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 11:59:17.183 [6348][6576]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 11:59:17.183 [6348][6576]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:01:03.152 [6944][848]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:01:03.152 [6944][848]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:01:25.933 [6936][3520]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:01:25.933 [6936][3520]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:01:38.400 [3960][3192]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:01:38.400 [3960][3192]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:01:46.169 [5096][7128]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:01:46.169 [5096][7128]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:01:56.340 [3560][2568]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:01:56.340 [3560][2568]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:02:30.444 [2700][6264]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:02:30.444 [2700][6264]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:05:13.447 [5732][7072]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:05:13.447 [5732][7072]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 12:05:24.976 [4680][2724]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 12:05:24.976 [4680][2724]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/14/24 18:41:30.273 [3396][6228]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/14/24 18:41:30.273 [3396][6228]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/15/24 13:35:09.313 [3560][5064]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/15/24 13:35:09.313 [3560][5064]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/15/24 13:37:42.023 [4040][1748]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/15/24 13:37:42.023 [4040][1748]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/15/24 13:37:59.259 [4564][6032]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/15/24 13:37:59.259 [4564][6032]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/15/24 13:45:09.818 [5304][6040]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/15/24 13:45:09.818 [5304][6040]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 04:40:29.018 [6060][4676]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 04:40:29.018 [6060][4676]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 04:40:37.317 [3248][2148]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 04:40:37.317 [3248][2148]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 04:42:49.943 [7216][416]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 04:42:49.943 [7216][416]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/16/24 04:44:01.579 [5352][5768]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 04:44:01.579 [5352][5768]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 13:40:25.564 [4664][5352]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:40:25.564 [4664][5352]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Error: Connect target failed
+
+05/16/24 13:43:31.147 [1464][820]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:43:31.147 [1464][820]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 13:44:31.063 [2216][2012]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:44:31.063 [2216][2012]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 13:44:38.001 [2532][2332]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:44:38.001 [2532][2332]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 13:44:47.780 [5016][820]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:44:47.780 [5016][820]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 13:44:56.897 [5832][1344]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:44:56.897 [5832][1344]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 13:59:22.130 [7024][4672]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 13:59:22.130 [7024][4672]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 14:11:45.878 [3892][2324]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 14:11:45.878 [3892][2324]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 14:15:31.515 [7096][6396]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 14:15:31.515 [7096][6396]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Connect status: Get kernel port ...
+
+Connect status: Connect to AP ...
+
+Error: Connect target failed
+
+05/16/24 15:15:01.728 [4336][6352]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 15:15:01.728 [4336][6352]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/16/24 15:15:15.006 [5344][932]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/16/24 15:15:15.006 [5344][932]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+05/17/24 18:10:50.235 [4320][6896]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/17/24 18:10:50.235 [4320][6896]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/17/24 18:11:30.540 [5492][7164]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/17/24 18:11:30.540 [5492][7164]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+05/17/24 18:13:09.735 [2488][1876]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+05/17/24 18:13:09.735 [2488][1876]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+
+Error: Connect target failed
+
+07/03/26 13:16:34.788 [4148][4116]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)-x64-x64
+
+07/03/26 13:16:34.789 [4148][4116]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)-x64-x64
+
+Connect target start-x64-x64
+
+Connect status: Boot ...-x64-x64
+
+07/03/26 13:36:53.339 [7236][21108]: META_DebugOff(): runtime trace is OFF now. (Init.cpp:1474)
+
+07/03/26 13:36:53.339 [7236][21108]: MetaConn_DebugOff ====>  (meta_conn.cpp:28)
+
+Connect target start
+
+Connect status: Boot ...
+

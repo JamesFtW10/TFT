@@ -1,0 +1,8 @@
+﻿[
+{"Devices":"Devices : Vsmart","Models":"Models : Auto","Platform":"Platform : Auto","Conn":"","Storage":"FRP","Brom":""},
+{"Devices":"Vsmart Bee 3","Models":"V230A","Platform":"MT6739","Conn":"auth","Brom":""},
+{"Devices":"Vsmart Active 3","Models":"V530A","Platform":"Helio P70","Conn":"auth","Brom":""},
+{"Devices":"Vsmart Star 4","Models":"V341A","Platform":"MT6765","Conn":"auth","Brom":""},
+{"Devices":"Vsmart Star 5","Models":"V352A","Platform":"MT6765","Conn":"auth","Brom":""},
+{"Devices":"Vsmart Bee 5","Models":"Bee 5","Platform":"MT6765","Conn":"auth","Brom":""}
+]

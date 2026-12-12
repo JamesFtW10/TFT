@@ -1,0 +1,52 @@
+keyPath>
+                <valueName>Version</valueName>
+                <minimumVersion>14.0.25008</minimumVersion>
+                <maximumVersion>14.0.25028</maximumVersion>
+              </registry>
+            </discoveryHint>
+          </or>
+        </discoveryHint>
+        <installerFile>
+          <fileSize>1933312</fileSize>
+          <installSize>2900000000</installSize>
+          <installerURL>http://go.microsoft.com/fwlink/?prd=12514&amp;pver=Dev14&amp;sbp=d14rel&amp;plcid=0x409&amp;clcid=0x409&amp;ar=25008.00&amp;sar=2015u2ctp1&amp;o1=TRK_Win10_VSTools_iOOB&amp;o2=TRK&amp;o3=windows\vstools&amp;o4=Windows_VSTools.exe</installerURL>
+          <burnBundle>
+            <usesVisualStudioUX>true</usesVisualStudioUX>
+          </burnBundle>
+        </installerFile>
+        <installCommands>
+          <cmdline>
+            <exe>%InstallerFile%</exe>
+            <commandLineArguments>/quiet /norestart /chainingpackage %ChainingPackage%</commandLineArguments>
+            <returnCodeMappings>
+              <mapping>
+                <returnCode>-2147185721</returnCode>
+                <successDelayedRebootRequired>
+                  <detailedInformation>The installation was successful and the computer needs to be restarted.</detailedInformation>
+                </successDelayedRebootRequired>
+              </mapping>
+            </returnCodeMappings>
+          </cmdline>
+        </installCommands>
+        <uninstallCommands>
+          <cmdline>
+            <exe>%InstallerFile%</exe>
+            <commandLineArguments>/quiet /norestart /uninstall /chainingpackage %ChainingPackage%</commandLineArguments>
+            <returnCodeMappings>
+              <mapping>
+                <returnCode>-2147185721</returnCode>
+                <successDelayedRebootRequired>
+                  <detailedInformation>The installation was successful and the computer needs to be restarted.</detailedInformation>
+                </successDelayedRebootRequired>
+              </mapping>
+            </returnCodeMappings>
+          </cmdline>
+        </uninstallCommands>
+        <repairCommands>
+          <cmdline>
+            <exe>%InstallerFile%</exe>
+            <commandLineArguments>/quiet /norestart /repair /chainingpackage %ChainingPackage%</commandLineArguments>
+            <returnCodeMappings>
+              <mapping>
+                <returnCode>-2147185721</returnCode>
+                <successDelayedReboot
